@@ -1,0 +1,14 @@
+{
+  "serviceName": "ticket-search-service",
+  "routeStatus": "On",
+  "serviceStatus": "New",
+  "regex": [
+    "/(?i)wcx-ticket-search/(?i)v[0-9][0-9]?/(?i)tickets(?:/)?+(.*)"
+  ],
+  "regexPriority": 10,
+  "upstreamURL": "http://vpce-0fec362f60af7d492-xh0lfpo7.vpce-svc-0594b2c47c550db55.us-west-2.vpce.amazonaws.com:80",
+  "plugins": {
+    "token-retrieve": true,
+    "token-validate": true
+  }
+}

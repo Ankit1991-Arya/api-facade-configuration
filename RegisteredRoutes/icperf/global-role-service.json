@@ -1,0 +1,13 @@
+{
+	"serviceName": "global-role-service",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)role-manager/v[0-9]/.*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://userhub-apps-glb.platform.perf.internal",
+	"plugins": {
+		"token-validate" : true
+	}
+} 

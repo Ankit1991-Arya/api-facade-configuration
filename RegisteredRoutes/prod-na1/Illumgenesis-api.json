@@ -1,0 +1,11 @@
+{
+    "serviceName": "Illumgenesis-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+    "regex": ["/(?i)eai-real-time-insight/+v[0-9]/(.+)"],
+    "regexPriority": 10,
+    "upstreamURL": "http://illuminate-na1-dmz.service.nicecxone.com:9091",
+    "plugins": {
+    }
+  }
+  

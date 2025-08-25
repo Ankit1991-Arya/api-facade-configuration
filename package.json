@@ -1,0 +1,23 @@
+{
+  "name": "mv-manager-lower",
+  "version": "1.0.0",
+  "description": "Manages Multi-Vector Rate Limiting rules in lower environments.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "mocha './test/unit/*.test.js'",
+    "test-with-coverage": "c8 --all mocha './test/unit/*.test.js'"
+  },
+  "type": "module",
+  "author": "Platform API team",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.3.4",
+    "chai": "^5.1.1",
+    "commander": "^10.0.0",
+    "esmock": "^2.6.6",
+    "mocha": "^10.6.0",
+    "octokit": "^4.0.2",
+    "sinon": "^18.0.0",
+    "uuid": "^10.0.0"
+  }
+}

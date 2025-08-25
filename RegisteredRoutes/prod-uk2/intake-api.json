@@ -1,0 +1,11 @@
+{
+	"serviceName": "intake-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)intake-service/v[0-9]+/(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://enterprise-proxy-local-uk2.infra.uksov1.internal/",
+	"plugins": {}
+}

@@ -1,0 +1,14 @@
+{
+	"serviceName": "ae-pi-acs-public-integration-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)acs-call-automation/(?i)v1/(?i)azure-webhook"
+	],
+	"regexPriority" : 20,
+	"upstreamURL": "https://acs-dmz-vpce-au1.platform.prod.internal",
+	"plugins": {
+		"token-retrieve": false,
+        "token-validate": false
+	   }
+}

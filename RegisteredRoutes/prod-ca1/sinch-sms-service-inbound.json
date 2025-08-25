@@ -1,0 +1,12 @@
+{
+    "serviceName": "sinch-sms-service-inbound",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+    "regex": ["/sinchsms/v1/inbound$"],
+    "regexPriority" : 10,
+    "upstreamURL": "https://sinchsms-dmz-vpce-ca1.omnichannel.prod.internal",
+    "plugins": {
+        "multivector-ratelimiting" : true,
+        "token-validate" : false
+    }
+}

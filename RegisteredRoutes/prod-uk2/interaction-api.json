@@ -1,0 +1,11 @@
+{
+	"serviceName": "interaction-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/+(?i)interaction-analytics-gateway/+(?i)v[.0-9]/+(?i)segments/+(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://analytics-uk2.nicecxone-sov1.uk/",
+	"plugins": {}
+}

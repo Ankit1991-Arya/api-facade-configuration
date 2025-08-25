@@ -1,0 +1,12 @@
+{
+  "serviceName": "rsr-ms-vocabulary-builder",
+  "routeStatus": "On",
+  "serviceStatus": "Updated",
+  "regex": [
+    "/(?i)vocabulary-builder/"
+  ],
+  "regexPriority" : 10,
+  "upstreamURL": "http://rsr-alb.dev.wfosaas.internal.com:80/",
+  "plugins": {
+  }
+}

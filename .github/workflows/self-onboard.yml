@@ -1,0 +1,35 @@
+name: self-onboarding
+on: 
+  pull_request:
+    types: [opened, reopened]
+env:
+ BRANCH_NAME: ${{ github.head_ref || github.ref_name }}
+ JOB_NAME: ${{ github.workflow }}
+jobs:
+  validate-service:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+      - run: npm ci
+      - uses: jitterbit/get-changed-files@v1
+        id: files
+      - env:
+          GITHUB_API_KEY: ${{ secrets.API_KEY }}
+        run: NEW_FILES="${{ steps.files.outputs.added }}" UPDATED_FILES="${{ steps.files.outputs.modified }}" RENAMED_FILES="${{ steps.files.outputs.renamed }}" node . --mode validate-service
+  generate:
+    runs-on: ubuntu-latest
+    needs: validate-service
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+      - run: npm ci
+      - uses: jitterbit/get-changed-files@v1
+        id: files
+      - env:
+          GITHUB_API_KEY: ${{ secrets.API_KEY }}
+        run: NEW_FILES="${{ steps.files.outputs.added }}" UPDATED_FILES="${{ steps.files.outputs.modified }}" RENAMED_FILES="${{ steps.files.outputs.renamed }}" node . --mode generate

@@ -1,0 +1,14 @@
+{
+	"serviceName": "datalake-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/(?i)datalake/v[0-9]+/datashare$",
+        "/(?i)datalake/v[0-9]+/datashare/storage-integration$",
+        "/(?i)datalake/v[0-9]+/datashare/reset-password-link$",
+        "/(?i)datalake/v[0-9]+/datashare/ipwhitelist$"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://datalake-eu2.platform.eusov1.internal",
+	"plugins": {}
+}

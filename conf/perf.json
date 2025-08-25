@@ -1,0 +1,5 @@
+{
+    "environmentUrl": "https://api-na1.perf.niceincontact.com",
+    "authEndpoint": "https://na1.staging.nice-incontact.com/authentication/v1/token/access-key",
+    "region": "us-west-2"
+}

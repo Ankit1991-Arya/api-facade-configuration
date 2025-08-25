@@ -1,0 +1,11 @@
+{
+	"serviceName": "datalake-registry-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/+(?i)data-request-registry/+v[0-9]+/+(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://data-streams-au2.nicecxone-sov1.au",
+	"plugins": {}
+}

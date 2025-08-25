@@ -1,0 +1,11 @@
+{
+	"serviceName": "recording-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/media-playback/+v[.0-9]/+(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://vpce-00465d0686a25c086-n23u1s7k.vpce-svc-0b1b08dde73b74ee3.ap-northeast-2.vpce.amazonaws.com:80",
+	"plugins": {}
+}

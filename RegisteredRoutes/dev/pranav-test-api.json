@@ -1,0 +1,14 @@
+{
+	"serviceName": "pranav-test-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)prod/(?i)session"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://6b1tenr4jd.execute-api.us-west-2.amazonaws.com",
+	"plugins": {
+    "token-retrieve": false,
+    "token-validate": false
+	}
+}

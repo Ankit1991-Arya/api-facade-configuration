@@ -1,0 +1,12 @@
+{
+  "serviceName": "screen-agent-manager-api",
+  "routeStatus": "On",
+  "serviceStatus": "New",
+  "regex": [
+    "/(?i)screen-agent-manager/"
+  ],
+  "regexPriority" : 10,
+  "upstreamURL": "http://vpce-099b874f0bb109e3e-y44hqm08.vpce-svc-0b99ea49b45b88ac3.us-west-2.vpce.amazonaws.com:80",
+  "plugins": {
+  }
+}

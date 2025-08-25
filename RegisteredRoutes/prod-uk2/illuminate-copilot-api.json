@@ -1,0 +1,11 @@
+{
+	"serviceName": "illuminate-copilot-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)agentcopilotapi/+v[0-9]+/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://acp-svc-af-uk2.illuminate.uksov1.internal/",
+	"plugins": {}
+}

@@ -1,0 +1,5 @@
+{
+    "environmentUrl": "https://api-jp1.niceincontact.com",
+    "authEndpoint": "https://jp1.niceincontact.com/authentication/v1/token/access-key",
+    "region": "ap-northeast-1"
+}

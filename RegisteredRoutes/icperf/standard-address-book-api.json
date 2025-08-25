@@ -1,0 +1,12 @@
+{
+  "serviceName": "standard-address-book-api",
+  "routeStatus": "On",
+  "serviceStatus": "New",
+  "regex": [
+    "/(?i)sab/(?i)v[0-9]/"
+  ],
+  "regexPriority" : 10,
+  "upstreamURL": "https://websocket-na1.nicecxone-perf.com",
+  "plugins": {
+  }
+}

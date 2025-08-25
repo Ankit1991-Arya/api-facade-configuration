@@ -1,0 +1,12 @@
+{
+    "serviceName": "authmanager-service",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+    "regex": [
+      "/(?i)auth-manager/(?i)v1"
+    ],
+    "regexPriority": 10,
+    "upstreamURL": "https://userhub-apps-glb.platform.ausov1.internal",
+    "plugins": {
+    }
+  }

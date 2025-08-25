@@ -1,0 +1,15 @@
+name: unit-testing
+on:
+  issue_comment:
+jobs:
+  unit-test:
+    runs-on: ubuntu-latest
+    if: ${{ github.event.issue.pull_request && startsWith(github.event.comment.body, 'Run unit test cases') }}
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+      - run: npm ci
+      - run: npm install c8 -g
+      - run: npm run test-with-coverage

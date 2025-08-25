@@ -1,0 +1,14 @@
+{
+	"serviceName": "presencesync-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/+(?i)psa/+v[.0-9]+/+(.+)",
+        "/+(?i)rta/+v[.0-9]+/+(.+)",
+        "/+(?i)rtd/+v[.0-9]+/+(.+)",
+        "/+(?i)adapter-apis/+v[.0-9]+/+(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://presencesync-au2.nicecxone-sov1.au",
+	"plugins": {}
+}

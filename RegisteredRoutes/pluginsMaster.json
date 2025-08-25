@@ -1,0 +1,20 @@
+[
+    "acd-cluster-routing",
+    "agent-rate-limiting",
+    "apifacade-prometheus",
+    "apifacade-transformer",
+    "incontrol-routing",
+    "legacyID-validate",
+    "logging-services",
+    "mock-services",
+    "multivector-ratelimiting",
+    "options-handler",
+    "service-rate-limiting",
+    "swa-redirect",
+    "telemetry-services",
+    "tenant-based-routings",
+    "tenant-rate-limiting",
+    "token-retrieve",
+    "token-validate",
+    "unified-login"
+]

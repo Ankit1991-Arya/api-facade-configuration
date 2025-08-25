@@ -1,0 +1,12 @@
+{
+	"serviceName": "RTM-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/+(?i)rt-screen-monitoring/+(?i)v[0-9]/+(?i)monitor-sessions",
+		"/+(?i)rt-screen-monitoring/+(?i)health"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://vpce-0bce87be43a2bdbe7-ykb4y77h.vpce-svc-032ef91579c704d46.ap-southeast-2.vpce.amazonaws.com:80",
+	"plugins": {}
+}

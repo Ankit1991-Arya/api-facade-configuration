@@ -1,0 +1,18 @@
+
+{
+	"serviceName": "swa-redirect-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/+(?i)openid/*",
+        "/+(?i)login/*",
+        "/+(?i)branding-details/*",
+        "/+(?i)date_time_formats",
+        "/+(?i)platform-cxone-translations",
+        "/+(?i)common_svg_icons/*",
+        "/+(?i)public/+user/+contactus"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://enterprise-proxy-uk2.infra.uksov1.internal",
+	"plugins": {}
+}

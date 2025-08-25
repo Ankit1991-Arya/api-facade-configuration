@@ -1,0 +1,16 @@
+{
+  "serviceName": "skills-acd-service",
+  "routeStatus": "On",
+  "serviceStatus": "Updated",
+  "regex": [
+    "/(?i)acd-skills/(?i)v[0-9][0-9]?/(?i)skills(?:/)?+(.*)"
+  ],
+  "regexPriority": 10,
+  "upstreamURL": "https://skills-acd-service-dmz-vpce-na1.omnichannel.test.internal",
+  "plugins": {
+    "apifacade-prometheus": true,
+    "telemetry-services": true,
+    "token-retrieve": true,
+    "token-validate": true
+  }
+}

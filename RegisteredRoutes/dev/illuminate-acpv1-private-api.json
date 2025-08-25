@@ -1,0 +1,12 @@
+{
+  "serviceName": "illuminate-acpv1-private-api",
+  "routeStatus": "On",
+  "serviceStatus": "New",
+  "regex": ["/(?i)agent-copilot/(?i)v[0-9]/"],
+  "regexPriority": 10,
+  "upstreamURL": "http://acp-svc-af-na1.illuminate.dev.internal:80",
+  "plugins": {
+    "token-retrieve": false,
+    "token-validate": true
+  }
+}

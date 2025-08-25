@@ -1,0 +1,13 @@
+{
+	"serviceName": "illuminate-observ-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)observabilitydashboard/(?i)v[0-9]/"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://illum-common-dmz-na1.illuminate.perf.internal:80",
+	"plugins": {
+		"token-retrieve": false
+	   }
+}

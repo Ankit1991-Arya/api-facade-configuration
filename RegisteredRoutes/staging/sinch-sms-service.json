@@ -1,0 +1,12 @@
+{
+    "serviceName": "sinch-sms-service",
+    "routeStatus": "On",
+    "serviceStatus": "Updated", 
+    "regex": ["/(?:sinchsms/v1/channels(?:/[a-zA-Z0-9-_]+(?:/[a-zA-Z0-9-_]+)*)?|sinchsms/health)$"],  
+    "regexPriority": 10,
+    "upstreamURL": "https://sinchsms-dmz-vpce-na1.omnichannel.staging.internal",  
+    "plugins": {
+        "multivector-ratelimiting" : true,
+        "token-validate" : true
+    }
+}

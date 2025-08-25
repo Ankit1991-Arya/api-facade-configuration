@@ -1,0 +1,12 @@
+{
+	"serviceName": "aai-agentassisthub-api",
+	"routeStatus": "On",
+	"serviceStatus": "New",
+	"regex": ["/(?i)v1/(?i)(agentassistconfigs|auditHistory|digital|featuretoggle)"],
+	"regexPriority": 10,
+	"upstreamURL": "http://agentassisthub-na1.mediaservices.dev.internal:80/",
+	"plugins": {
+		"token-retrieve": false,
+		"token-validate": false
+	}
+}

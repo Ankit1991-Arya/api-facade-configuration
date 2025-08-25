@@ -1,0 +1,15 @@
+{
+	"serviceName": "access-key-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)access-key-management/v[0-9]+/access-keys/validate$"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://enterprise-proxy-local-eu2.infra.eusov1.internal",
+	"plugins": {
+		"token-retrieve": false,
+		"token-validate": false
+	}
+
+}

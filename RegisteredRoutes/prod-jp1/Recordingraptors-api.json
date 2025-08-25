@@ -1,0 +1,11 @@
+{
+    "serviceName": "Recordingraptors-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+    "regex": ["/+(?i)search-service/+(.+)","/+(?i)searchapi/+(.+)","/+(?i)queriesapi/+(.+)"],
+    "regexPriority": 10,
+    "upstreamURL": "http://vpce-0cbb9a3e2e0d0b594-vij2pc35.vpce-svc-0bf1f1d6eeb6d82d1.ap-northeast-1.vpce.amazonaws.com:80",
+    "plugins": {
+    }
+  }
+  

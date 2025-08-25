@@ -1,0 +1,12 @@
+{
+	"serviceName": "cxss-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/cxss-versioning/v1/app-configurations*",
+        "/cxss-versioning/v1/app-registrations*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://cxss-versioning-au2.selfservice.ausov1.internal",
+	"plugins": {}
+}

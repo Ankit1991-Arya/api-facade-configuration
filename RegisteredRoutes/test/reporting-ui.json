@@ -1,0 +1,12 @@
+{
+	"serviceName": "reporting-ui",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)reports-manager/(?i)v[0-9][0-9]?/(?i)report-request-result/(?i)job/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://reports-manager-dmz-vpce-na1.datareporting.test.internal",
+	"plugins": {
+	}
+}

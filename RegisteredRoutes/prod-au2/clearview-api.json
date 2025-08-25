@@ -1,0 +1,12 @@
+{
+	"serviceName": "clearview-api",
+    "routeStatus": "On",
+    "serviceStatus": "updated",
+	"regex": [
+		"/+(?i)clearview-integration/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://clearview-api-dmz-vpce-au2.datareporting.ausov1.internal",
+	"plugins": {}
+
+}

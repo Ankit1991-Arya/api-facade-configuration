@@ -1,0 +1,13 @@
+{
+	"serviceName": "Searchquerygen-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)search-query-gen/(?i)v[.0-9]/(?i)generate"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://vpce-05908ac8603d40a71-9pmg0nnc.vpce-svc-0dfefa845e7827c55.us-west-2.vpce.amazonaws.com:80",
+	"plugins": {
+		"token-retrieve": false
+	   }
+}

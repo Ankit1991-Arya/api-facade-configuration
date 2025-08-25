@@ -1,0 +1,14 @@
+{
+	"serviceName": "dfo-be-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/(?i)dfo/+[0-9]+.[0-9]+"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://api-de-uk2.nicecxone-sov1.uk",
+	"plugins": {
+		"token-retrieve": false,
+		"token-validate": false
+	}
+}

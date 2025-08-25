@@ -1,0 +1,13 @@
+{
+	"serviceName": "wfo-api",
+    "routeStatus": "On",
+    "serviceStatus": "Updated",
+	"regex": [
+		"/.+"
+	],
+	"regexPriority" : -1,
+	"upstreamURL": "https://enterprise-proxy-local-eu2.infra.eusov1.internal/",
+	"plugins": {
+		"token-validate": false
+	}
+}

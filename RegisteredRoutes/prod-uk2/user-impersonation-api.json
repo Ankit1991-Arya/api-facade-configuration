@@ -1,0 +1,13 @@
+{
+	"serviceName": "user-impersonation-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/(?i)user-impersonation/(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://universal-app-glb.platform.uksov1.internal/",
+	"plugins": {
+        
+    }
+}

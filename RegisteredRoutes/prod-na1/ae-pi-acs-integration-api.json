@@ -1,0 +1,14 @@
+{
+	"serviceName": "ae-pi-acs-integration-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/(?i)ready",
+        "/(?i)alive",
+        "/(?i)acs-call-automation/(?i)v[0-9]/*"
+    ],
+	"regexPriority" : 10,
+	"upstreamURL": "https://acs-dmz-vpce-na1.platform.prod.internal",
+	"plugins": {
+	   }
+}

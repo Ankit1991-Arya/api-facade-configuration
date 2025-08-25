@@ -1,0 +1,5 @@
+{
+    "environmentUrl": "https://api-au1.niceincontact.com",
+    "authEndpoint": "https://au1.nice-incontact.com/authentication/v1/token/access-key",
+    "region": "ap-southeast-2"
+}

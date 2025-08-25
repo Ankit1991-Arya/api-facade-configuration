@@ -1,0 +1,16 @@
+{
+  "serviceName": "hours-of-operations-acd-service",
+  "routeStatus": "On",
+  "serviceStatus": "Updated",
+  "regex": [
+    "/(?i)hours-of-operations/(?i)v[0-9][0-9]?/(?i)hours-of-operations(?:/)?+(.*)"
+  ],
+  "regexPriority": 10,
+  "upstreamURL": "https://hours-of-operations-acd-service-dmz-vpce-na1.omnichannel.perf.internal",
+  "plugins": {
+    "apifacade-prometheus": true,
+    "telemetry-services": true,
+    "token-retrieve": true,
+    "token-validate": true
+  }
+}

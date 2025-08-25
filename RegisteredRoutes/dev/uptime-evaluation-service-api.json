@@ -1,0 +1,14 @@
+{
+	"serviceName": "uptime-evaluation-service-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)uptime-data/v[0-9]/.*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://uptime-evaluation-na1.service.nicecxone-dev.com/",
+	"plugins": {
+		"token-validate" : true,
+        "token-retrieve": false
+	}
+} 

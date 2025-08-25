@@ -1,0 +1,11 @@
+{
+	"serviceName": "cxscicd-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)cxstudio-cicd/+(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://cxs-dmz-vpce-ae1.selfservice.prod.internal/",
+	"plugins": {}
+}

@@ -1,0 +1,14 @@
+{
+	"serviceName": "cxss-anonymous-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/cxss-versioning/v1/app-urls*"
+	],
+	"regexPriority" : 100,
+	"upstreamURL": "https://cxss-versioning-uk2.selfservice.uksov1.internal",
+	"plugins": {
+		"token-retrieve": false,
+		"token-validate": false
+	}
+}

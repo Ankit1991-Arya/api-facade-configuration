@@ -1,0 +1,15 @@
+{
+	"serviceName": "unifiedlogin-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/$",
+        "/+(?i)ua/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://universal-app-glb.platform.ausov1.internal/",
+	"plugins": {
+        "token-retrieve": false,
+		"token-validate": false
+    }
+}

@@ -1,0 +1,5 @@
+{
+    "environmentUrl": "https://api-ca1.niceincontact.com",
+    "authEndpoint": "https://ca1.niceincontact.com/authentication/v1/token/access-key",
+    "region": "ca-central-1"
+}

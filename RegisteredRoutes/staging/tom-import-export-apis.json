@@ -1,0 +1,11 @@
+{
+  "serviceName": "tom-import-export-apis",
+  "routeStatus": "On",
+  "serviceStatus": "New",
+  "regex": ["/timeoff-manager/allotments/import", "/timeoff-manager/[a-zA-Z0-9]{1,50}/summary"],
+  "regexPriority" : 10,
+  "upstreamURL": "https://na1.staging.nice-incontact.com",
+  "plugins": {
+    "multivector-ratelimiting" : true
+  }
+}

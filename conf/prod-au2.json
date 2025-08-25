@@ -1,0 +1,5 @@
+{
+    "environmentUrl": "https://api-au2.nicecxone-sov1.au",
+    "authEndpoint": "https://au2.nicecxone-sov1.au/authentication/v1/token/access-key",
+    "region": "ap-southeast-2"
+}

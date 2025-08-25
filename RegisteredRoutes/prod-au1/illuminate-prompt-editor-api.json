@@ -1,0 +1,12 @@
+{
+  "serviceName": "illuminate-prompt-editor-api",
+  "routeStatus": "On",
+  "serviceStatus": "New",
+  "regex": [
+    "/(?i)eai-prompt-editor/(?i)v[0-9]/"
+  ],
+  "regexPriority": 10,
+  "upstreamURL": "http://illuminate-au1-dmz.service.nicecxone.com:9094",
+  "plugins": {
+  }
+}

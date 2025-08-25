@@ -1,0 +1,15 @@
+
+{
+	"serviceName": "speed2lead-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/outbound-detail-record",
+        "/request-contacts",
+        "/contacts/queue",
+        "/health-check"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://outbound-speed-to-lead-uk2.nicecxone-sov1.uk/",
+	"plugins": {}
+}

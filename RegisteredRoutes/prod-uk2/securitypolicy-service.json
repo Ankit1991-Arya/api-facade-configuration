@@ -1,0 +1,11 @@
+{
+	"serviceName": "securitypolicy-service",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)security-policy/(?i)v[0-9]/.*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://userhub-apps-glb.platform.uksov1.internal",
+	"plugins": {}
+}

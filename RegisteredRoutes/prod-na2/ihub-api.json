@@ -1,0 +1,11 @@
+{
+	"serviceName": "ihub-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/+(?i)ihub-core/+(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://vpce-07fd5ca440cc57c43-vsyht624.vpce-svc-0c5d74f230fd584c4.us-east-1.vpce.amazonaws.com:80",
+	"plugins": {}
+}

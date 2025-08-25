@@ -1,0 +1,5 @@
+{
+    "environmentUrl": "https://api-nvir.test.niceincontact.com",
+    "authEndpoint": "https://na1.test.nice-incontact.com/authentication/v1/token/access-key",
+    "region": "us-east-1"
+}

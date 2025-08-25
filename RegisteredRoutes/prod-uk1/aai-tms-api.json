@@ -1,0 +1,12 @@
+{
+	"serviceName": "aai-tms-api",
+	"routeStatus": "On",
+	"serviceStatus": "New",
+	"regex": ["/(?i)aai/(?i)tms/"],
+	"regexPriority": 10,
+	"upstreamURL": "https://aai-tms-api-dmz-vpce-uk1.mediaservices.prod.internal/",
+	"plugins": {
+		"token-retrieve": false,
+		"token-validate": false
+	}
+}

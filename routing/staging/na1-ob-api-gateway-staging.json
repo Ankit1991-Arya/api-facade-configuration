@@ -1,0 +1,36 @@
+{
+    "configName": "na1-ob-api-gateway-staging",
+    "configStatus": "active",
+    "configRegion": "us-west-2",
+    "configType": "routing",
+    "configValue": {
+            "AssociatedService": "acd-api-service",
+        "upstream_toggleURL": "api-gateway-na1.staging.niceincontact.com",
+        "urls": [
+                "\/+(?i)incontactapi\/+services\/(v3[1-9]|v[4-9][0-9]|v\\d{3,})+\\.\\d*\/skills\/[.0-9]+\/thank-you-page",
+                "\/+(?i)incontactapi\/+services\/(v3[1-9]|v[4-9][0-9]|v\\d{3,})+\\.\\d*\/skills\/[.0-9]+\/parameters\/xs-settings",
+                "\/+(?i)incontactapi\/+services\/(v3[1-9]|v[4-9][0-9]|v\\d{3,})+\\.\\d*\/skills\/[.0-9]+\/parameters\/retry-settings",
+                "\/+(?i)incontactapi\/+services\/(v3[1-9]|v[4-9][0-9]|v\\d{3,})+\\.\\d*\/skills\/[.0-9]+\/parameters\/general-settings",
+                "\/+(?i)incontactapi\/+services\/(v3[1-9]|v[4-9][0-9]|v\\d{3,})+\\.\\d*\/skills\/[.0-9]+\/parameters\/delivery-preferences"
+            ],
+            "tenant": [                    
+					"11ed8cfd-e1ed-e886-81a0-0050568eed58",
+					"11ed8c7a-b9af-7608-81a0-0050568eed58",
+					"11ef2ce4-88a1-9236-81e4-0050568e12a4",
+					"11ed91e9-1e8e-3c72-838c-0050569a5a45",
+					"11ed43ea-0346-da37-8385-0050569a5a45",
+					"11ef2cda-c6d8-3acc-8114-0050569a8cda",
+					"11ec48ba-3b5d-8ebe-8dd7-005056a10a16",
+					"11ed3ac0-3882-b424-8127-0050569a2276",
+					"11ef1d29-540b-771a-8148-0050569ac6fa",
+					"11ed2a0a-5fe3-fd50-807f-0242ac110004",
+					"11ed8d42-c549-0b90-a83a-0242ac110002",
+					"11ec0681-bfa4-33c0-b0fb-0242ac110002",
+		    			"11ec0681-c578-f831-b2fb-0242ac110003",
+					"11ef2d7b-0fff-9490-8726-0242ac110003",
+					"11ed49ab-70de-3740-aa51-0242ac110004",
+					"11ef2ce9-8e90-2c30-8726-0242ac110003",
+					"11ed9d7b-5111-e960-94e8-0242ac110002"					
+            ]
+        }
+}

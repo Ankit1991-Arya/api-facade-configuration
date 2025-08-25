@@ -1,0 +1,5 @@
+{
+    "environmentUrl": "https://api-eu2.nicecxone-sov1.eu",
+    "authEndpoint": "https://eu2.nicecxone-sov1.eu/authentication/v1/token/access-key",
+    "region": "eu-central-1"
+}

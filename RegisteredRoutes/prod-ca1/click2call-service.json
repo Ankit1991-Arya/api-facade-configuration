@@ -1,0 +1,13 @@
+{
+    "serviceName": "click2call-service",
+    "routeStatus": "On",
+    "serviceStatus": "Updated",
+    "regex": ["/(?i)ClickToCall/(?i)GetJWT2Token","/(?i)ClickToCall/(?i)health-check"],
+    "regexPriority": 10,
+    "upstreamURL": "https://clicktocall-ca1.mediaservices.prod.internal/prod",
+    "plugins": {
+        "multivector-ratelimiting" : true,
+        "token-validate" : false
+    }
+  }
+  

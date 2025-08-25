@@ -1,0 +1,17 @@
+{
+	"serviceName": "globalauthenticator-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/+(?i).well-known/+openid-configuration",
+        "/+(?i).well-known/+cxone-configuration",
+        "/+(?i)auth/+",
+        "/+(?i)auth-admin/*"
+    ],
+	"regexPriority" : 10,
+	"upstreamURL": "https://auth-glb.platform.uksov1.internal/",
+	"plugins": {
+        "token-retrieve": false,
+		"token-validate": false
+    }
+}

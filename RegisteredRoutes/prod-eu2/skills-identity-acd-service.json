@@ -1,0 +1,16 @@
+{
+    "serviceName": "skills-identity-acd-service",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+    "regex": [
+      "/(?i)skills-identities/(?i)v[0-9][0-9]?/+(.+)"
+    ],
+    "regexPriority": 10,
+    "upstreamURL": "https://skills-identity-acd-service-dmz-vpce-eu2.omnichannel.eusov1.internal",
+    "plugins": {
+      "apifacade-prometheus": true,
+      "telemetry-services": true,
+      "token-retrieve": true,
+      "token-validate": true
+    }
+  }

@@ -1,0 +1,12 @@
+{
+  "serviceName": "illuminate-actions-api",
+  "routeStatus": "On",
+  "serviceStatus": "New",
+  "regex": ["/(?i)actionsapi/+v[0-9]+/*"],
+  "regexPriority": 10,
+  "upstreamURL": "http://illuminate-uk1-dmz.service.nicecxone.com:9092",
+  "plugins": {
+    "token-retrieve": false,
+    "token-validate": true
+  }
+}

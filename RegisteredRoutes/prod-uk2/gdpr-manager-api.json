@@ -1,0 +1,11 @@
+{
+	"serviceName": "gdpr-manager-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)privacy/(?i)v1"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://userhub-apps-glb.platform.uksov1.internal",
+	"plugins": {}
+}

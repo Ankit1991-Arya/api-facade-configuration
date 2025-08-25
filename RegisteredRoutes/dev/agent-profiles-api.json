@@ -1,0 +1,12 @@
+{
+    "serviceName": "agent-profiles-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+    "regex": [
+      "/(?i)agent-profiles/(?i)v[0-9]/"
+    ],
+    "regexPriority" : 10,
+    "upstreamURL": "https://websocket-na1.dev.niceincontact.com",
+    "plugins": {
+    }
+  }

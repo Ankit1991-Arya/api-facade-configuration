@@ -1,0 +1,16 @@
+{
+  "serviceName": "point-of-contacts-acd-service",
+  "routeStatus": "On",
+  "serviceStatus": "Updated",
+  "regex": [
+    "/(?i)acd-point-of-contacts/(?i)v[0-9][0-9]?/(?i)point-of-contacts(?:/)?+(.*)"
+  ],
+  "regexPriority": 10,
+  "upstreamURL": "https://point-of-contacts-acd-service-dmz-vpce-na1.omnichannel.staging.internal",
+  "plugins": {
+    "apifacade-prometheus": true,
+    "telemetry-services": true,
+    "token-retrieve": true,
+    "token-validate": true
+  }
+}

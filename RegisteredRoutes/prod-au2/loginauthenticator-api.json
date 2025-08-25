@@ -1,0 +1,14 @@
+{
+	"serviceName": "loginauthenticator-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+        "/+(?i)authenticators/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://login-authenticator-glb.platform.ausov1.internal/",
+	"plugins": {
+        "token-retrieve": false,
+		"token-validate": false
+    }
+}

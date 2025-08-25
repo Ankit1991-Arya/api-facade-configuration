@@ -1,0 +1,5 @@
+{
+    "environmentUrl": "https://api-ae1.nicecxone.com",
+    "authEndpoint": "https://ae1.nicecxone.com/authentication/v1/token/access-key",
+    "region": "me-central-1"
+}

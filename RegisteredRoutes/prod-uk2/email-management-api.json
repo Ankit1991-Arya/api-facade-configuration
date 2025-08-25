@@ -1,0 +1,14 @@
+{
+	"serviceName": "email-management-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)email-management/v[0-9]+/(.+)"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://email-management-api-uk2.omnichannel.uksov1.internal",
+	"plugins": {
+		"token-retrieve": false,
+		"token-validate": false
+	}
+}

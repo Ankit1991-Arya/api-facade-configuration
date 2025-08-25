@@ -1,0 +1,11 @@
+{
+	"serviceName": "wfm-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/schedules/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://eu2.nicecxone-sov1.eu/",
+	"plugins": {}
+}

@@ -1,0 +1,12 @@
+{
+	"serviceName": "illuminate-copilot-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)agentcopilotapi/+v[0-9]+/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://illuminate-uk1-dmz.service.nicecxone.com:9092",
+	"plugins": {
+	}
+}

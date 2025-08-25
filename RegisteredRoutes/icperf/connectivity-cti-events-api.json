@@ -1,0 +1,10 @@
+{
+  "serviceName": "connectivity-cti-events-api",
+  "routeStatus": "On",
+  "serviceStatus": "New",
+  "regex": ["/(?i)cti-events/(?i)v[0-9]/"],
+  "regexPriority": 20,
+  "upstreamURL": "http://vpce-01bce60bb77554469-w01ohkg5.vpce-svc-0f47b316868afe757.us-west-2.vpce.amazonaws.com:80",
+  "plugins": {
+  }
+}

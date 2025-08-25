@@ -1,0 +1,13 @@
+{
+	"serviceName": "illuminate-observ-api",
+    "routeStatus": "On",
+    "serviceStatus": "Updated",
+	"regex": [
+		"/(?i)observabilitydashboard/(?i)v[0-9]/"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://illuminate-au1-dmz.service.nicecxone.com",
+	"plugins": {
+		"token-retrieve": false
+	   }
+}

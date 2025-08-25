@@ -1,0 +1,11 @@
+{
+	"serviceName": "illuminate-action-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/(?i)actionsapi/+v[0-9]+/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "http://illum-svc-af-uk2.illuminate.uksov1.internal/",
+	"plugins": {}
+}

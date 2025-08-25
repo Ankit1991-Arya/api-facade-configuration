@@ -1,0 +1,12 @@
+{
+	"serviceName": "clearview-api",
+    "routeStatus": "On",
+    "serviceStatus": "New",
+	"regex": [
+		"/+(?i)clearview-integration/*"
+	],
+	"regexPriority" : 10,
+	"upstreamURL": "https://clearview-api-dmz-vpce-uk2.datareporting.uksov1.internal",
+	"plugins": {}
+
+}
